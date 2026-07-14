@@ -21,3 +21,11 @@ A modern insurance management web application built using React, TypeScript and 
 npm install
 
 npm run dev
+
+## Developer
+
+Akhand Pratap Vishwakarma
+
+LinkedIn: https://www.linkedin.com/in/akhand-pratap-vishwakarma-b2294633b/
+
+GitHub: https://github.com/Akhand2006-star
