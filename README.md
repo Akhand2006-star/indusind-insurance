@@ -1,10 +1,23 @@
-# IndusInd Insurance Platform
+# IndusInd Insurance
 
-React + TypeScript project.
+A modern insurance management web application built using React, TypeScript and Vite.
 
-## Run
+## Features
+- Dashboard
+- Policy Management
+- Claims Tracking
+- Wallet
+- Insurance Assistant
+- Responsive Design
 
-```bash
+## Tech Stack
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+
+## Run Locally
+
 npm install
+
 npm run dev
-```
