@@ -1,9 +1,15 @@
+
 import { Policy, Claim, UserProfile } from './types';
+import avatar from "./assets/avatar.jpg";
+import healthPrime from "./assets/health-prime.jpg";
+import healthLite from "./assets/health-lite.jpg";
+import motor from "./assets/motor.jpg";
+import swift from "./assets/swift.jpg";
 
 export const initialUserProfile: UserProfile = {
   name: 'Arjun',
   phone: '9876543210',
-  avatar: 'https://lh3.usercontent.com/aida-public/AB6AXuChtd_noDglJUFL8x5WyRFsD5-iwv9ZFUqqwp6Lb_Pm3MF2H-sCbE9cVvCxtaMcTo5lbNPRKnRWSR5Sr1hU71O0o6P5EqN04pEwetPmKkiJoWWWJWoj2Ar_Kh1AP1QdtJHle21OBQVDmKiNddHRtCXzCDNJX3uRc4qIM5kVuLs6MwctaAdzBbitrKABGF2KxjFJKm3kmTLlydkFgC0vD-YO1ghb_-DK1art-c7pCqNWJqUgW_L16y6NGTzShEn5FSQlnlPeWWvebe5v',
+  avatar: avatar,
   insuranceScore: 85,
   betterThanPercentage: 92,
   claimCredits: 4250,
@@ -25,7 +31,7 @@ export const defaultPolicies: Policy[] = [
     status: 'none',
     hospitals: '12,000+ Hospitals',
     roomRent: 'No Limit',
-    image: 'https://lh3.usercontent.com/aida-public/AB6AXuDK5zt_ErCzJI3PSFZsN6fMaz6IFyVOXhBCl1ChQniPEKgciU8TXRd-IPPITFNMb-YJuWU4mhDDV3qbbZZ8Ve3JFCXjHMbRIQkTKaCfQnIUlMGCvV4SbsP6e1bdNY1AyRKpJsn-hUMvNz0wQH12yxOd45AXfDVNXp9VagAU8RHwO3LmtonoPo1a6nWu-E2WhMzPOo9SRb2avIcxIYtzVSk6bjVAihsbRLZw9LGhHpWnZbCKX73rtZHtqCJ6m2S17lHN43wjdbzS3m2E',
+    image: healthPrime,
     rating: 4.8,
     reviewsCount: 12400,
     isPopular: true,
@@ -42,7 +48,7 @@ export const defaultPolicies: Policy[] = [
     status: 'none',
     hospitals: '8,500+ Hospitals',
     roomRent: '₹5,000/Day',
-    image: 'https://lh3.usercontent.com/aida-public/AB6AXuCyBXCz3lUahqikNSgqQysu_udH9B_kGxz6YP2wL_AkRTg9ueb-rek7oAF4rOLQyL_bXLDa5Y2MmWT7et8NfpcITGl27n2xkEuXI73OuhRM4lYs2TtAy6vCQi6ILLSh2Idj6UuZWTIUYKQpvkBXSBfVTgOzU5c448IoIpgxl2znjYwmiVT0GF3G9doNCYHlYX78pg_NAZ5FjS70xWxapA2Ix4x4_lPcBRqE2H8vEIlYiARR7o3LJc2Gbo18XW01RT4HIrizUosU-ro0',
+    image: healthLite,
     rating: 4.3,
     reviewsCount: 4120,
     isBestValue: true,
@@ -59,7 +65,7 @@ export const defaultPolicies: Policy[] = [
     status: 'none',
     hospitals: '6,200+ Garages',
     roomRent: 'N/A',
-    image: 'https://lh3.usercontent.com/aida-public/AB6AXuCPQJE-PRY4ice70eNMFCpjpRmKJOQphSrgjHtQozewxpWDYTxUThHc1NIk-CoDzJMyNYWiT9i5etTFSJIk_If_SRNesicRnErZeF9gBWzym5hUHoibfI8xYMp-fEIdHTgFkHgn_M9ev9uq0Ap-Bqm1YVBq-_kqPHniZMPZRGiIMLHsA1VSKMq2DTsG7sI8lYLu52PFa6dJW39teDJIdANIgWLrUW_i7sgUgDw1oFNjkgrdUQg3lgf0eoAZWxlgg3XnSn6t_AsCZ1Ta',
+    image: motor,
     rating: 4.6,
     reviewsCount: 8900,
     isPopular: false,
@@ -80,7 +86,7 @@ export const defaultPolicies: Policy[] = [
     policyNo: 'IND-CAR-2023-8842',
     hospitals: '6,200+ Garages',
     roomRent: 'N/A',
-    image: 'https://lh3.usercontent.com/aida-public/AB6AXuDqcchvXmDY8qDPTxtQrH3nCxiLijenAqzPkwEHECCDQaH3J8lP1FPb9V2SByf0nklbuIE6iHuvcRgbQhD3AQTkWGYL4xp9SV0a7x1nFmRsZDgnmvEGlSswfuzrS4F4cAPo0XJIV_kbcWvVJyK-VCI0L1YPX4pCIYGcR1GIBe7Yqbk2Y0tTJPEmMri9T_kr89YW6fXFyiDlR3w5CMXI4e4KVjMJZQuKL7ao9UH30HZlz8UnK4MwDBiEcuucwFK9UQ1oLHg3xDI8vs25',
+    image: swift,
   },
   {
     id: 'health-shield',
@@ -97,8 +103,7 @@ export const defaultPolicies: Policy[] = [
     policyNo: 'IND-HLT-9921-X01',
     hospitals: '10,000+ Hospitals',
     roomRent: 'No Limit',
-    image: 'https://lh3.usercontent.com/aida-public/AB6AXuDK5zt_ErCzJI3PSFZsN6fMaz6IFyVOXhBCl1ChQniPEKgciU8TXRd-IPPITFNMb-YJuWU4mhDDV3qbbZZ8Ve3JFCXjHMbRIQkTKaCfQnIUlMGCvV4SbsP6e1bdNY1AyRKpJsn-hUMvNz0wQH12yxOd45AXfDVNXp9VagAU8RHwO3LmtonoPo1a6nWu-E2WhMzPOo9SRb2avIcxIYtzVSk6bjVAihsbRLZw9LGhHpWnZbCKX73rtZHtqCJ6m2S17lHN43wjdbzS3m2E',
-  },
+    image: healthPrime,},
 ];
 
 export const initialClaims: Claim[] = [
