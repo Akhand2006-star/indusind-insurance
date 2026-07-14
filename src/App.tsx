@@ -1,4 +1,6 @@
 import React, { useState, useEffect } from 'react';
+import swift from "./assets/swift.jpg";
+import onboardingImage from "./assets/health-prime.jpg";
 import { motion, AnimatePresence } from 'motion/react';
 import {
   Menu,
@@ -171,7 +173,7 @@ export default function App() {
     {
       title: 'Simplified Insurance',
       desc: 'Experience a new era of protection with transparent policies and straightforward coverage designed for your modern lifestyle.',
-      image: 'https://lh3.usercontent.com/aida-public/AB6AXuCyBXCz3lUahqikNSgqQysu_udH9B_kGxz6YP2wL_AkRTg9ueb-rek7oAF4rOLQyL_bXLDa5Y2MmWT7et8NfpcITGl27n2xkEuXI73OuhRM4lYs2TtAy6vCQi6ILLSh2Idj6UuZWTIUYKQpvkBXSBfVTgOzU5c448IoIpgxl2znjYwmiVT0GF3G9doNCYHlYX78pg_NAZ5FjS70xWxapA2Ix4x4_lPcBRqE2H8vEIlYiARR7o3LJc2Gbo18XW01RT4HIrizUosU-ro0',
+      image: onboardingImage,
     },
     {
       title: 'Fastest Claims',
@@ -685,7 +687,7 @@ export default function App() {
                 <div className="relative h-44 overflow-hidden group">
                   <div 
                     className="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-105" 
-                    style={{ backgroundImage: `url('https://lh3.usercontent.com/aida-public/AB6AXuDqcchvXmDY8qDPTxtQrH3nCxiLijenAqzPkwEHECCDQaH3J8lP1FPb9V2SByf0nklbuIE6iHuvcRgbQhD3AQTkWGYL4xp9SV0a7x1nFmRsZDgnmvEGlSswfuzrS4F4cAPo0XJIV_kbcWvVJyK-VCI0L1YPX4pCIYGcR1GIBe7Yqbk2Y0tTJPEmMri9T_kr89YW6fXFyiDlR3w5CMXI4e4KVjMJZQuKL7ao9UH30HZlz8UnK4MwDBiEcuucwFK9UQ1oLHg3xDI8vs25')` }}
+                    style={{ backgroundImage: `url(${swift})` }}
                   ></div>
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
                   <div className="absolute bottom-4 left-4 text-white">
@@ -1497,7 +1499,7 @@ export default function App() {
             <div className="relative h-64 rounded-2xl overflow-hidden shadow-lg border border-outline-variant/30 group">
               <div className="absolute inset-0 bg-primary/20 z-10 group-hover:bg-primary/10 transition-colors"></div>
               <img 
-                src="https://lh3.usercontent.com/aida-public/AB6AXuChCuKHg09x-dB5QVm2EWR9yI_vrl8N_jrYKQ5qaBLWFAXTGebG1ASJ2pYsJ2W6JmpTQ-wyGJQBuD8jZBG2zOGebl-zaBjDCTrXsHh6sMY2lAMdEtysgIWZ5kkDleNj7KwjG69wFwN3u02CReqdTZpJcdpNZ1oJg6sa6ZGynS9Q3uB4GUCJ-aXgnjyy9Q9DISs4eVCv--lLuVi_tsww-62UYXyrQLcGlUjefXJp5NIUyuqXMD2rTFWJV3SLFtlcxzDaJlTDSlizidUT" 
+                src={onboardingImage}
                 className="w-full h-full object-cover group-hover:scale-102 transition-transform duration-[1500ms]"
                 alt="Hospital corridor" 
               />
