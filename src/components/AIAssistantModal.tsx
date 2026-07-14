@@ -59,45 +59,47 @@ export default function AIAssistantModal({ isOpen, onClose, initialQuery }: AIAs
     setMessages(prev => [...prev, userMsg]);
     setInputValue('');
     setIsLoading(true);
+const text = textToSend.toLowerCase();
 
-    try {
-      const response = await fetch('/api/chat', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ messages: [...messages, userMsg] }),
-      });
+let reply = "";
 
-      if (!response.ok) {
-        throw new Error('Could not get response from AI server.');
-      }
+if (text.includes("claim")) {
+  reply =
+    "You can submit a Health, Motor, Travel or Home claim from the Claims section. Once documents are uploaded, verification usually takes 24–48 hours.";
+} else if (
+  text.includes("prime") ||
+  text.includes("lite") ||
+  text.includes("compare")
+) {
+  reply =
+    "Indus Health Prime offers ₹10L coverage with maternity benefits and access to 12,000+ cashless hospitals. Indus Health Lite offers ₹5L coverage with a lower premium.";
+} else if (text.includes("premium") || text.includes("price")) {
+  reply =
+    "Health Prime starts from ₹599/month, while Health Lite starts from ₹349/month. Final premium depends on age and coverage.";
+} else if (text.includes("renew")) {
+  reply =
+    "You can renew your policy online in just a few minutes from the Dashboard or Policies section.";
+} else {
+  reply =
+  "I can help you compare plans, explain policy benefits, estimate premiums and guide you through the claims process. Let me know what you'd like to know.";
+}
 
-      const data = await response.json();
-      
-      const assistantMsg: ChatMessage = {
-        id: `ai-${Date.now()}`,
-        role: 'model',
-        content: data.content,
-        timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
-      };
+setTimeout(() => {
+  setMessages(prev => [
+    ...prev,
+    {
+      id: `ai-${Date.now()}`,
+      role: "model",
+      content: reply,
+      timestamp: new Date().toLocaleTimeString([], {
+        hour: "2-digit",
+        minute: "2-digit",
+      }),
+    },
+  ]);
 
-      setMessages(prev => [...prev, assistantMsg]);
-    } catch (error: any) {
-  console.error(error);
-
-  const errorMsg: ChatMessage = {
-    id: `err-${Date.now()}`,
-    role: 'system',
-    content: 'Sorry, our AI Assistant is temporarily unavailable. Please try again in a few moments or contact customer support if the issue continues.',
-    timestamp: new Date().toLocaleTimeString([], {
-      hour: '2-digit',
-      minute: '2-digit',
-    }),
-  };
-
-  setMessages(prev => [...prev, errorMsg]);
-}finally {
-      setIsLoading(false);
-    }
+  setIsLoading(false);
+}, 700);
   };
 
   return (
@@ -184,7 +186,7 @@ export default function AIAssistantModal({ isOpen, onClose, initialQuery }: AIAs
                   </div>
                   <div className="bg-surface-container-lowest border border-outline-variant p-3.5 rounded-2xl flex items-center gap-2">
                     <RefreshCw size={14} className="animate-spin text-primary" />
-                    <span className="text-xs text-on-surface-variant">Expert is thinking...</span>
+                    <span className="text-xs text-on-surface-variant">Checking policy details...</span>
                   </div>
                 </div>
               )}
